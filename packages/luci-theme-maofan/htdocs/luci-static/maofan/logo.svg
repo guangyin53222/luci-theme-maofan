@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 -1 100 100"><path d="m -9 -1h100v100h-100z" fill="#00B5E2"/><path d="m40.5 50.8a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2m-40.5-33.9 7 6.8a47.5 47.5 0 0 1 67.2 0l7-6.8a57.2 57.2 0 0 0-81.2 0" fill="#fff"/><path d="m12.5 29.2 6.8 7a30 30 0 0 1 42.6 0l6.8-7a39.7 39.7 0 0 0-56.3 0" fill="#fff"/><path d="m24.8 41.6 6.8 6.9a12.6 12.6 0 0 1 18 0l6.8-6.9a22.3 22.3 0 0 0-31.6 0" fill="#fff"/><path d="m64.9 39.7a30.2 30.2 0 1 1-48.7 0l-6.9-7a39.9 39.9 0 1 0 62.5 0z" fill="#002B49"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="2" x2="56" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#707EFF"/>
+      <stop offset="46%" stop-color="#4F5BEA"/>
+      <stop offset="100%" stop-color="#292FA8"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#70B8FF"/>
+      <stop offset="100%" stop-color="#8A5CFF"/>
+    </linearGradient>
+    <linearGradient id="antenna" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#70B8FF"/>
+      <stop offset="50%" stop-color="#4F5BEA"/>
+      <stop offset="100%" stop-color="#0B1021"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="38" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3A4565"/>
+      <stop offset="100%" stop-color="#0B1021"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cb-logo-sq"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+
+  <!-- 背景与圆角边框 -->
+  <g clip-path="url(#cb-logo-sq)">
+    <rect width="64" height="64" fill="url(#bg)"/>
+    <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+  </g>
+
+  <!-- 路由器主体 -->
+  <g transform="translate(0, -1)">
+    <!-- 长天线 -->
+    <rect x="15.5" y="18" width="2.2" height="20" rx="1" fill="url(#antenna)"/>
+    <circle cx="16.6" cy="18.5" r="1.2" fill="#70B8FF" filter="url(#glow)"/>
+    <rect x="46.3" y="18" width="2.2" height="20" rx="1" fill="url(#antenna)"/>
+    <circle cx="47.4" cy="18.5" r="1.2" fill="#70B8FF" filter="url(#glow)"/>
+
+    <!-- 金属机身 -->
+    <rect x="7" y="38" width="50" height="10" rx="4" fill="url(#body)"/>
+    <!-- 机身高光 -->
+    <path d="M7 42 Q32 39 57 42" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.3"/>
+
+    <!-- 绿色指示灯带 -->
+    <circle cx="26" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="29" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="32" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="35" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="38" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+  </g>
+</svg>
