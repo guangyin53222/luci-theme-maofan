@@ -60,7 +60,7 @@
 	<body class="lang_{{ dispatcher.lang }} {{ entityencode(striptags(node?.title ?? ''), true) }}" data-page="{{ entityencode(join('-', ctx.request_path), true) }}">
 		{% if (!blank_page): %}
 		<header>
-			<a class="brand mf-brand-wordmark" href="{{ dispatcher.build_url('admin/dashboard') }}" title="{{ brand_title }} · 光银主题">
+			<a class="brand mf-brand-wordmark" href="{{ dispatcher.build_url('admin/dashboard') }}" title="{{ brand_title }} · 猫点饭🐈主题">
 				<span class="mf-brand-wrap">
 					<span class="mf-brand-name">{{ brand_title }}</span>
 					<span class="mf-brand-pill" aria-hidden="true">
